@@ -18,42 +18,46 @@ In short, I plan on creating a web-app that will allow me to collaborate with ro
 #### User Goals:
 
  * ##### Admin users: 
-   + 
-   + 
-   + 
+   + View pages not yet publicly released (i.e. beta pages).
+   + Create Alerts for all users to see on the next opening of the app.
+   + Write and publish posts to an Updates page that all users may visit.
  * ##### Observer users:
-   +
-   + 
-   + 
+   + Get an understanding of how the website would work if they were logged in.
+   + Log in to an account.
+   + Register for an account.
  * ##### Regular users:
-   +
-   + 
-   + 
+   + Create Recipes
+   + Register/add owned ingredients
+   + Share recipes with friends/contacts
+   + Share Meal Invites with friends/contacts
+   + Accept Meal Invites
+   + Claim ingredients in a recipe as owned/contributing
 
 #### User-User relationships:
 
  * ##### Admin users: 
-   + 
-   + 
+   + Admins share all relationships with regular users.
  * ##### Observer users:
-   +
-   + 
+   + No relationships until signed in.
  * ##### Regular users:
-   +
-   + 
+   + Regular User -> Regular User (contact invitation)
+   + Regular User <-> Regular User (contacts)
 
 #### User-Object relationships:
 
  * ##### Admin users: 
-   + 
-   + 
+   + Admin users may create and have ownership over updates posted to the updates page
  * ##### Observer users:
-   + 
-   + 
+   + May create temporary meals that will not be stored past page-refresh in a demo-app
+   + ^ The above creates all regular user-object relationships without a backend
  * ##### Regular users:
-   + 
-   + 
-
+   + User -> Ingredient (users have a list of commonly used ingredients associated with them for autocomplete purposes)
+   + User -> Recipe (users have a list of commonly used Recipes associated with them for autocomplete purposes)
+   + User <-> Meal (Ownership)
+   + User -> Meal (Shared in meal)
+   + User <-> Meal (Accepted meal)
+   + User -> Meal:Ingredient (suggested ownership of ingredient of meal)
+   + User <-> Meal:Ingredient (Responsibility for ingredient quantity of meal)
 #### Object-Object relationships
 
  * ##### Ingredient: 
@@ -68,3 +72,5 @@ In short, I plan on creating a web-app that will allow me to collaborate with ro
  * ##### Meal:
    + 
    + 
+
+API's usage ideas: Autocomplete recipe and ingredient information using https://www.programmableweb.com/api/food Spoontacular. Integrate Google Contacts to allow users to invite people from their google contacts list to the app to be their app-contacts.
