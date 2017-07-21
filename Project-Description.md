@@ -21,17 +21,18 @@ In short, I plan on creating a web-app that will allow me to collaborate with ro
    + View pages not yet publicly released (i.e. beta pages).
    + Create Alerts for all users to see on the next opening of the app.
    + Write and publish posts to an Updates page that all users may visit.
+   + Edit all data in user pages.
  * ##### Observer users:
    + Get an understanding of how the website would work if they were logged in.
    + Log in to an account.
    + Register for an account.
- * ##### Regular users:
-   + Create Recipes
-   + Register/add owned ingredients
-   + Share recipes with friends/contacts
-   + Share Meal Invites with friends/contacts
-   + Accept Meal Invites
-   + Claim ingredients in a recipe as owned/contributing
+ * ##### Regular users (Essentially two user roles as they may be an owner or a contributor to a meal and can see/may only perform certain actions based off of what type of user they are in relation to the meal being viewed):
+   + Create Recipes.
+   + Register/add owned ingredients.
+   + Share recipes with friends/contacts.
+   + Share Meal Invites with friends/contacts.
+   + Accept Meal Invites.
+   + Claim ingredients in a recipe as owned/contributing.
 
 #### User-User relationships:
 
