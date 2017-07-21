@@ -5,7 +5,13 @@ In short, I plan on creating a web-app that will allow me to collaborate with ro
 -----
 
 Domain Objects:
- * Ingredient {string, unit-cost}
+ * Ingredient: {name, Ingredient Type, unit-cost}
  * Recipe: {Ingredients: ratio}
  * Stash: {UserID, Ingredient list + amount}
  * Meal: {Recipe, Date, Contacts & Contact ingredient responsibilities, Place}
+
+User Types:
+* Admin: self-explanatory
+* Observer: any un-signed-in user (give user a localized preview of what signed in users can do)
+* Regular-user: signed in users may share Recipes and Meals with their contacts and delegate responsibilities to contacts who have said that they will be coming to a meal.
+
