@@ -8,7 +8,7 @@ In short, I plan on creating a web-app that will allow me to collaborate with ro
  * Ingredient: {name, Ingredient Type, unit-cost}
  * Recipe: {Ingredients: ratio}
  * Stash: {UserID, Ingredient list + amount}
- * Meal: {Recipe, Date, Contacts & Contact ingredient responsibilities, Place}
+ * Meal: {Recipe, Date, Contacts & Contact ingredient responsibilities, Place, Discussion}
 
 #### User Types:
  * Admin user: self-explanatory
@@ -42,6 +42,7 @@ In short, I plan on creating a web-app that will allow me to collaborate with ro
  * ##### Regular users:
    + Regular User -> Regular User (contact invitation)
    + Regular User <-> Regular User (contacts)
+   + Regular User -> Regular User (Transparent Contact: can see user's Ingredient Stash)
 
 #### User-Object relationships:
 
@@ -52,6 +53,7 @@ In short, I plan on creating a web-app that will allow me to collaborate with ro
    + ^ The above creates all regular user-object relationships without a backend
  * ##### Regular users:
    + User -> Ingredient (users have a list of commonly used ingredients associated with them for autocomplete purposes)
+   + User <-> Stash
    + User -> Recipe (users have a list of commonly used Recipes associated with them for autocomplete purposes)
    + User <-> Meal (Ownership)
    + User -> Meal (Shared in meal)
@@ -61,16 +63,15 @@ In short, I plan on creating a web-app that will allow me to collaborate with ro
 #### Object-Object relationships
 
  * ##### Ingredient: 
-   + 
-   + 
+   + Ingredient <-> Recipe 
+   + Ingredient <-> Stash
  * ##### Recipe:
-   + 
-   + 
+   + Ingredient <-> Recipe 
+   + Recipe <-> Meal
  * ##### Stash:
-   + 
-   + 
+   + Ingredient <-> Stash
  * ##### Meal:
-   + 
-   + 
+   + Recipe <-> Meal
+   + Meal <-> Discussion (discussion is a comment thread under a meal regarding logistics)
 
 API's usage ideas: Autocomplete recipe and ingredient information using https://www.programmableweb.com/api/food Spoontacular. Integrate Google Contacts to allow users to invite people from their google contacts list to the app to be their app-contacts.
