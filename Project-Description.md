@@ -24,17 +24,23 @@ In short, I plan on creating a web-app that will allow me to collaborate with ro
  * ##### Observer users:
    +
    + 
+   + 
  * ##### Regular users:
    +
+   + 
+   + 
 
 #### User-User relationships:
 
  * ##### Admin users: 
    + 
+   + 
  * ##### Observer users:
    +
+   + 
  * ##### Regular users:
    +
+   + 
 
 #### User-Object relationships:
 
