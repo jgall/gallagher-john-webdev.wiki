@@ -1,2 +1,1 @@
-### Project Description ###
 I (and my roommates) enjoy cooking food for ourselves and one another however struggle with the organization required to plan for and buy the ingredients for a shared meal. 
