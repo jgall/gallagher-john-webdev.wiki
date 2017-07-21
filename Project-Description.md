@@ -19,9 +19,12 @@ In short, I plan on creating a web-app that will allow me to collaborate with ro
 
  * ##### Admin users: 
    + 
+   + 
+   + 
  * ##### Observer users:
    +
- * ##### Regular users
+   + 
+ * ##### Regular users:
    +
 
 #### User-User relationships:
@@ -30,14 +33,32 @@ In short, I plan on creating a web-app that will allow me to collaborate with ro
    + 
  * ##### Observer users:
    +
- * ##### Regular users
+ * ##### Regular users:
    +
 
 #### User-Object relationships:
 
  * ##### Admin users: 
    + 
+   + 
  * ##### Observer users:
-   +
- * ##### Regular users
-   +
+   + 
+   + 
+ * ##### Regular users:
+   + 
+   + 
+
+#### Object-Object relationships
+
+ * ##### Ingredient: 
+   + 
+   + 
+ * ##### Recipe:
+   + 
+   + 
+ * ##### Stash:
+   + 
+   + 
+ * ##### Meal:
+   + 
+   + 
