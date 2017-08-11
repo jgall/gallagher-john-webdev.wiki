@@ -1,0 +1,1 @@
+In my prototype, a user can register (and stay signed in via cookies), and then search for recipes in order to plan meals. They can then share said meals with other users who will also then be able to see their planned meals. 
