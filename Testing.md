@@ -34,6 +34,8 @@ Once bob has added alice back as a contact, when you create a meal you will see 
 
 Ingredients as listed in the user stash are the same mongo ingredients listed in recipes when searched for. Users can use this to plan which recipes they can make with the ingredients that they own at home. 
 
+#### additional user role: if you sign in as bob, you will notice that he has an additional button in his profile that lets him create recipes
+
 #### An admin creates a user
 
 go to alice user profile -> click admin page button -> click user link in type selection -> click create under operation selection. Enter the information of the user you wish to create in the form of JSON. 
