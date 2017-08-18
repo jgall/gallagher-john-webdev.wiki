@@ -4,9 +4,12 @@ My project is a Meal Planning WebApp. The majority of it is fairly self-intuitiv
 My website has a full-fledged contact area that houses three different user-user relationships. (outgoing contact request, incoming contact request, and existing contacts)
 
 
-A user related to another user,
+#### A user related to another user,
 
-A user searches for list of domain objects that match a criteria, 
+
+
+
+#### A user searches for list of domain objects that match a criteria, 
 
 A user views details of a particular domain object listed in the search results,
 
